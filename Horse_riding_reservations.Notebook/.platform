@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Horse_riding_reservations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d40a51df-a3aa-97c0-45dd-2770ef095558"
+  }
+}

@@ -1,0 +1,133 @@
+table new_areas
+	lineageTag: 0d24d099-f79e-4bab-834f-f1f540129e4c
+	sourceLineageTag: [dbo].[new_areas]
+
+	column cleanStatus
+		dataType: string
+		lineageTag: f0d595fb-b470-4184-881e-92f97545c064
+		sourceLineageTag: cleanStatus
+		summarizeBy: none
+		sourceColumn: cleanStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: 746931c9-efde-499b-b3a5-aa2700f5e993
+		sourceLineageTag: description
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column extension
+		dataType: string
+		lineageTag: 55c3a492-65a6-4492-847c-6fdd80a912b5
+		sourceLineageTag: extension
+		summarizeBy: none
+		sourceColumn: extension
+
+		annotation SummarizationSetBy = Automatic
+
+	column guestDescription
+		dataType: string
+		lineageTag: cdcb3115-4ea7-464e-9a73-d21174d97d1c
+		sourceLineageTag: guestDescription
+		summarizeBy: none
+		sourceColumn: guestDescription
+
+		annotation SummarizationSetBy = Automatic
+
+	column inactive
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a39704ca-bb17-4103-9f71-54094a814c3e
+		sourceLineageTag: inactive
+		summarizeBy: none
+		sourceColumn: inactive
+
+		annotation SummarizationSetBy = Automatic
+
+	column interconnecting
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 2813dd03-7b64-47b1-bfbb-123387224bde
+		sourceLineageTag: interconnecting
+		summarizeBy: none
+		sourceColumn: interconnecting
+
+		annotation SummarizationSetBy = Automatic
+
+	column keyNumber1
+		dataType: string
+		lineageTag: fd4356b0-7778-4af3-9a4c-9cd62ec57b76
+		sourceLineageTag: keyNumber1
+		summarizeBy: none
+		sourceColumn: keyNumber1
+
+		annotation SummarizationSetBy = Automatic
+
+	column keyNumber2
+		dataType: string
+		lineageTag: 99e31695-05e7-4eb9-86dc-6317ace91ed4
+		sourceLineageTag: keyNumber2
+		summarizeBy: none
+		sourceColumn: keyNumber2
+
+		annotation SummarizationSetBy = Automatic
+
+	column maxOccupants
+		dataType: int64
+		formatString: 0
+		lineageTag: cd07bcea-e0c9-43cc-8b2f-50bff5c7b8bb
+		sourceLineageTag: maxOccupants
+		summarizeBy: none
+		sourceColumn: maxOccupants
+
+		annotation SummarizationSetBy = Automatic
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: ef99d02f-63a4-4a13-914f-a60be7b1a4bb
+		sourceLineageTag: id
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column name
+		dataType: string
+		lineageTag: 4d5734bc-8870-4633-b22f-c9656677e7d0
+		sourceLineageTag: name
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoryId
+		dataType: int64
+		formatString: 0
+		lineageTag: 7d0c79ab-be42-4095-9b95-0e7c011fe9a8
+		sourceLineageTag: categoryId
+		summarizeBy: none
+		sourceColumn: categoryId
+
+		annotation SummarizationSetBy = Automatic
+
+	column propertyId
+		dataType: int64
+		formatString: 0
+		lineageTag: 01f32e8d-bc89-4dcb-b216-82b2c339adc4
+		sourceLineageTag: propertyId
+		summarizeBy: none
+		sourceColumn: propertyId
+
+		annotation SummarizationSetBy = Automatic
+
+	partition new_areas = entity
+		mode: directLake
+		source
+			entityName: new_areas
+			expressionSource: 'DirectLake - RMS_LH'
+

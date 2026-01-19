@@ -1,0 +1,152 @@
+table dim_date_range
+	lineageTag: c662d100-7e83-4efc-8fc1-61741099269c
+	sourceLineageTag: [dbo].[dim_date_range]
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 12d15d3b-682d-4deb-8be2-9287a7d46b49
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: c62ad33e-f22d-458d-8446-a360766a5ebf
+		sourceLineageTag: Year
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 345e04e2-544e-4121-a38e-6ec7be5cfb8d
+		sourceLineageTag: Month
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthName
+		dataType: string
+		lineageTag: 30191522-a523-4fa0-8f1e-51e93613b95f
+		sourceLineageTag: MonthName
+		summarizeBy: none
+		sourceColumn: MonthName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 31aea8c4-d465-4ff6-b0da-129fce005cb2
+		sourceLineageTag: Quarter
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekOfYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fe40f56-5ff3-4ca5-b486-9997a17c9187
+		sourceLineageTag: WeekOfYear
+		summarizeBy: none
+		sourceColumn: WeekOfYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayName
+		dataType: string
+		lineageTag: 7fbf9db2-aa4f-4a22-b91a-b1dfcb51da3d
+		sourceLineageTag: DayName
+		summarizeBy: none
+		sourceColumn: DayName
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfWeekNum
+		dataType: int64
+		formatString: 0
+		lineageTag: e0825a17-6c8f-4ebc-9b4f-69335a7f84df
+		sourceLineageTag: DayOfWeekNum
+		summarizeBy: none
+		sourceColumn: DayOfWeekNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWeekday
+		dataType: int64
+		formatString: 0
+		lineageTag: 53ec8dc2-518a-4a5f-9f14-312c9bb553eb
+		sourceLineageTag: IsWeekday
+		summarizeBy: none
+		sourceColumn: IsWeekday
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekStartDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ff456b94-b497-491b-b771-0130b2817f5b
+		sourceLineageTag: WeekStartDate
+		summarizeBy: none
+		sourceColumn: WeekStartDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthStartDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 99e6f92d-8b3a-451c-909d-156d1d3ac581
+		sourceLineageTag: MonthStartDate
+		summarizeBy: none
+		sourceColumn: MonthStartDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearStartDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 102c1b50-db7c-411d-8cbd-4e5b78a9e884
+		sourceLineageTag: YearStartDate
+		summarizeBy: none
+		sourceColumn: YearStartDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsTodayNZ
+		dataType: int64
+		formatString: 0
+		lineageTag: d62a9535-45c7-4e56-8bad-9d44b158ff42
+		sourceLineageTag: IsTodayNZ
+		summarizeBy: none
+		sourceColumn: IsTodayNZ
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsFutureNZ
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ef3da8a-302b-43a6-acd6-7b6b025bf1a5
+		sourceLineageTag: IsFutureNZ
+		summarizeBy: none
+		sourceColumn: IsFutureNZ
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date_range = entity
+		mode: directLake
+		source
+			entityName: dim_date_range
+			expressionSource: 'DirectLake - RMS_LH'
+

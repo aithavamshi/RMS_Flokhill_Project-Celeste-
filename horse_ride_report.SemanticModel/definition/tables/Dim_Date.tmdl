@@ -1,0 +1,80 @@
+table Dim_Date
+	lineageTag: 5ce55825-1df2-4c0c-a5c5-ba47c75458e0
+
+	column Date
+		formatString: Long Date
+		lineageTag: 39a5b9c9-adf9-47a1-8ef8-71444d165936
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: 169257a1-d405-435b-82b3-4115ee21f253
+			defaultHierarchy: LocalDateTable_67bbd336-80a8-44f6-a817-870612ad1575.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		formatString: 0
+		lineageTag: 63019088-2a6d-46eb-9977-16a6e4405709
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quarter No'
+		formatString: 0
+		lineageTag: 274f8942-76d5-476c-b1be-b13215af3b44
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Quarter No]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		formatString: 0
+		lineageTag: cdca77e2-a6bb-475f-9fd2-7206838c8ad2
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day
+		formatString: 0
+		lineageTag: 8abac078-2a17-4ab3-aaf5-754345daeaef
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Day]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name'
+		lineageTag: 525ca9ce-5161-44d1-9eac-d05d4a2c1c6b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Name]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Date = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    CALENDAR(
+				        MIN(rms_horse_riding[arrivalDate.1]),
+				        MAX(rms_horse_riding[departureDate])
+				        ),
+				        "Year",YEAR([DATE]),
+				        "Quarter No", QUARTER ( [Date] ),
+				        "Month", MONTH([Date]),
+				        "Day",DAY([Date]),
+				        "Month Name", FORMAT ( [Date], "MMMM" )
+				        )
+
+	annotation PBI_Id = 31543b3f6dfc452a9fff9b9cefdc7e6b
+

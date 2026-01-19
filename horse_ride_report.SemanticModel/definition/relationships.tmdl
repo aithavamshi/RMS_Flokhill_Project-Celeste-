@@ -1,0 +1,13 @@
+relationship 17ea3091-e8b5-6375-8c21-03581badb57d
+	fromColumn: rms_horse_riding.guestId
+	toColumn: rms_new_guest_details.id
+
+relationship 169257a1-d405-435b-82b3-4115ee21f253
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dim_Date.Date
+	toColumn: LocalDateTable_67bbd336-80a8-44f6-a817-870612ad1575.Date
+
+relationship 381b89e5-3ed3-fcbf-fdc1-fff2c3ebb8c3
+	fromColumn: rms_horse_riding.'arrivalDate.1'
+	toColumn: Dim_Date.Date
+

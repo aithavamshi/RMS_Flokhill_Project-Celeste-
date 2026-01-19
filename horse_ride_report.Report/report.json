@@ -1,0 +1,102 @@
+{
+  "config": "{\"version\":\"5.68\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY25SU11\",\"type\":2,\"version\":{\"visual\":\"2.4.0\",\"report\":\"3.0.0\",\"page\":\"2.3.0\"}}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [
+    "bciCalendarCC0FA2BFE4B54EE1ACCFE383B9B1DE61"
+  ],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY25SU11",
+            "path": "BaseThemes/CY25SU11.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Horse_riding_Report",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "643868972000a5ea1100",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"567aea4a207c5c1a6054\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1.5444073676074128,\"y\":67.95392417472617,\"z\":4000,\"width\":1255.6031898648266,\"height\":143.62988518748938,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"measures (2).Total Reservations\"},{\"queryRef\":\"measures (2).Today Arrivals\"},{\"queryRef\":\"measures (2).Total Adults\"},{\"queryRef\":\"measures (2).Total Guests\"},{\"queryRef\":\"measures (2).Confirmed Bookings\"},{\"queryRef\":\"measures (2).Departed Bookings\"},{\"queryRef\":\"measures (2).Cancelled Bookings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"measures (2)\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Adults\"},\"Name\":\"measures (2).Total Adults\",\"NativeReferenceName\":\"Total Adults\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Guests\"},\"Name\":\"measures (2).Total Guests\",\"NativeReferenceName\":\"Total Guests\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Cancelled Bookings\"},\"Name\":\"measures (2).Cancelled Bookings\",\"NativeReferenceName\":\"Cancelled Bookings\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Confirmed Bookings\"},\"Name\":\"measures (2).Confirmed Bookings\",\"NativeReferenceName\":\"Confirmed Bookings\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Departed Bookings\"},\"Name\":\"measures (2).Departed Bookings\",\"NativeReferenceName\":\"Departed Bookings\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Today Arrivals\"},\"Name\":\"measures (2).Today Arrivals\",\"NativeReferenceName\":\"Today Arrivals\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Reservations\"},\"Name\":\"measures (2).Total Reservations\",\"NativeReferenceName\":\"Total Reservations\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Reservations\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"padding\":[{\"properties\":{\"paddingUniform\":{\"expr\":{\"Literal\":{\"Value\":\"6L\"}}}},\"selector\":{\"id\":\"default\"}}],\"layout\":[{\"properties\":{\"columnCount\":{\"expr\":{\"Literal\":{\"Value\":\"9L\"}}},\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"style\":{\"expr\":{\"Literal\":{\"Value\":\"'Cards'\"}}}}},{\"properties\":{\"paddingUniform\":{\"expr\":{\"Literal\":{\"Value\":\"18L\"}}}},\"selector\":{\"id\":\"default\"}}],\"value\":[{\"properties\":{\"horizontalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'center'\"}}}},\"selector\":{\"id\":\"default\"}}]}}}",
+          "filters": "[]",
+          "height": 143.63,
+          "width": 1255.60,
+          "x": 1.54,
+          "y": 67.95,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"7f9347de3638df49abd3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":723.75,\"y\":261.25,\"z\":1000,\"width\":458.75,\"height\":318.75,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"bciCalendarCC0FA2BFE4B54EE1ACCFE383B9B1DE61\",\"projections\":{\"measure\":[{\"queryRef\":\"measures (2).Total Reservations\"}],\"category\":[{\"queryRef\":\"Dim_Date.Date\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"measures (2)\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Dim_Date\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Reservations\"},\"Name\":\"measures (2).Total Reservations\",\"NativeReferenceName\":\"Total Reservations\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Dim_Date.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}}}]},\"columnProperties\":{\"measures (2).Total Reservations\":{\"displayName\":\"Total Reservations\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataLabels\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"25D\"}}}}}],\"calendarColors\":[{\"properties\":{\"startColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}},\"endColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.2}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 318.75,
+          "width": 458.75,
+          "x": 723.75,
+          "y": 261.25,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"830621f2eedb535b0157\",\"layouts\":[{\"id\":0,\"position\":{\"x\":953.75,\"y\":0,\"z\":0,\"width\":280,\"height\":83.75,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Dim_Date.Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Dim_Date\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Dim_Date.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 83.75,
+          "width": 280.00,
+          "x": 953.75,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"ea2223d03114cecb8a6d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1.5444073676074128,\"y\":251.73840092000827,\"z\":3000,\"width\":690.3500933205136,\"height\":432.4340629300756,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"rms_horse_riding.guestId\"},{\"queryRef\":\"rms_horse_riding.arrivalDate.1\"},{\"queryRef\":\"rms_horse_riding.arrival_time\"},{\"queryRef\":\"rms_new_guest_details.guestSurname\"},{\"queryRef\":\"rms_horse_riding.notes\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"rms_horse_riding\",\"Type\":0},{\"Name\":\"r1\",\"Entity\":\"rms_new_guest_details\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"guestId\"},\"Name\":\"rms_horse_riding.guestId\",\"NativeReferenceName\":\"guestId\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r1\"}},\"Property\":\"guestSurname\"},\"Name\":\"rms_new_guest_details.guestSurname\",\"NativeReferenceName\":\"guest name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"notes\"},\"Name\":\"rms_horse_riding.notes\",\"NativeReferenceName\":\"notes\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"arrivalDate.1\"},\"Name\":\"rms_horse_riding.arrivalDate.1\",\"NativeReferenceName\":\"arrivalDate\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"arrival_time\"},\"Name\":\"rms_horse_riding.arrival_time\",\"NativeReferenceName\":\"arrival_time\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"notes\"}}}]},\"columnProperties\":{\"rms_new_guest_details.guestSurname\":{\"displayName\":\"guest name\"},\"rms_horse_riding.arrivalDate.1\":{\"displayName\":\"arrivalDate\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"columnHeaders\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}}}}],\"values\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 432.43,
+          "width": 690.35,
+          "x": 1.54,
+          "y": 251.74,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"fcf21c38cf8d14446a57\",\"layouts\":[{\"id\":0,\"position\":{\"x\":682.5,\"y\":0,\"z\":2000,\"width\":280,\"height\":83.75,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"rms_horse_riding.id\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"rms_horse_riding\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"id\"},\"Name\":\"rms_horse_riding.id\",\"NativeReferenceName\":\"id\"}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]}}}",
+          "filters": "[]",
+          "height": 83.75,
+          "width": 280.00,
+          "x": 682.50,
+          "y": 0.00,
+          "z": 2000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "70dc8ab576b40e8123fe",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"ad9e7b62ab70db9cc802\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1.2841131750137158,\"y\":8.988792225096011,\"z\":0,\"width\":1278.976722313661,\"height\":711.3986989575985,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"rms_horse_riding.guestId\"},{\"queryRef\":\"rms_horse_riding.arrivalDate.1\"},{\"queryRef\":\"rms_horse_riding.arrival_time\"},{\"queryRef\":\"rms_new_guest_details.guestSurname\"},{\"queryRef\":\"rms_horse_riding.status\"},{\"queryRef\":\"rms_horse_riding.notes\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"rms_horse_riding\",\"Type\":0},{\"Name\":\"r1\",\"Entity\":\"rms_new_guest_details\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"guestId\"},\"Name\":\"rms_horse_riding.guestId\",\"NativeReferenceName\":\"guestId\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r1\"}},\"Property\":\"guestSurname\"},\"Name\":\"rms_new_guest_details.guestSurname\",\"NativeReferenceName\":\"guest name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"notes\"},\"Name\":\"rms_horse_riding.notes\",\"NativeReferenceName\":\"Reservation_notes\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"arrivalDate.1\"},\"Name\":\"rms_horse_riding.arrivalDate.1\",\"NativeReferenceName\":\"arrivalDate\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"arrival_time\"},\"Name\":\"rms_horse_riding.arrival_time\",\"NativeReferenceName\":\"arrival_time\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"status\"},\"Name\":\"rms_horse_riding.status\",\"NativeReferenceName\":\"status\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"notes\"}}}]},\"columnProperties\":{\"rms_new_guest_details.guestSurname\":{\"displayName\":\"guest name\"},\"rms_horse_riding.arrivalDate.1\":{\"displayName\":\"arrivalDate\"},\"rms_horse_riding.notes\":{\"displayName\":\"Reservation_notes\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"columnHeaders\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}}}}],\"values\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 711.40,
+          "width": 1278.98,
+          "x": 1.28,
+          "y": 8.99,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

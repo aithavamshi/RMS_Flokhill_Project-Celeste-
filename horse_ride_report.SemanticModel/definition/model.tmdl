@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["rms_horse_riding","rms_new_guest_details","measures (2)"]
+
+ref table rms_horse_riding
+ref table rms_new_guest_details
+ref table Dim_Date
+ref table 'measures (2)'
+ref table DateTableTemplate_78e030e1-aba2-451e-88a7-39f5d3f6a0c8
+ref table LocalDateTable_67bbd336-80a8-44f6-a817-870612ad1575
+
+ref cultureInfo en-US
+

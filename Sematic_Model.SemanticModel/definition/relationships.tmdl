@@ -1,0 +1,17 @@
+relationship 8d1ab303-2d82-be98-3610-141d620d625a
+	fromColumn: guest.id
+	toColumn: activities_reservations.guestId
+
+relationship ddde594d-69f8-a61b-0b65-b891d137e3ed
+	fromColumn: activities_reservations.areaId
+	toColumn: new_areas.id
+
+relationship 44e4de74-69c7-e15d-92aa-0182a63b85ea
+	fromColumn: activities_reservations.arrivalDate
+	toColumn: dim_date_range.Date
+
+relationship 93f8dd14-873c-bc3c-b3b6-8731d90475a0
+	isActive: false
+	fromColumn: activities_reservations.departureDate
+	toColumn: dim_date_range.Date
+

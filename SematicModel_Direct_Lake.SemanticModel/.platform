@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SematicModel_Direct_Lake"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0d5894c3-b577-8f68-47d0-c90e5843c1e1"
+  }
+}

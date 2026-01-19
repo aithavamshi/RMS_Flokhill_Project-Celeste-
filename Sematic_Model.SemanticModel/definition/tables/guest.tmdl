@@ -1,0 +1,450 @@
+table guest
+	lineageTag: 6387e860-89bd-4929-a83b-69f623fad300
+	sourceLineageTag: [dbo].[guest]
+
+	column addressLine1
+		dataType: string
+		lineageTag: d8e65663-01eb-41b0-8c7e-65ddb5809162
+		sourceLineageTag: addressLine1
+		summarizeBy: none
+		sourceColumn: addressLine1
+
+		annotation SummarizationSetBy = Automatic
+
+	column addressLine2
+		dataType: string
+		lineageTag: ef13ac54-d4d5-4b34-972e-296f57d2efce
+		sourceLineageTag: addressLine2
+		summarizeBy: none
+		sourceColumn: addressLine2
+
+		annotation SummarizationSetBy = Automatic
+
+	column addressLine3
+		dataType: string
+		lineageTag: 3ae783ff-02dd-480b-b89a-1848e4362387
+		sourceLineageTag: addressLine3
+		summarizeBy: none
+		sourceColumn: addressLine3
+
+		annotation SummarizationSetBy = Automatic
+
+	column birthday
+		dataType: string
+		lineageTag: cfedad0a-4cbd-4c79-9abc-707d43d577da
+		sourceLineageTag: birthday
+		summarizeBy: none
+		sourceColumn: birthday
+
+		annotation SummarizationSetBy = Automatic
+
+	column companyId
+		dataType: int64
+		formatString: 0
+		lineageTag: 2bce16e4-2467-4cd3-83f5-1fd5f07a8ead
+		sourceLineageTag: companyId
+		summarizeBy: count
+		sourceColumn: companyId
+
+		annotation SummarizationSetBy = Automatic
+
+	column countryId
+		dataType: int64
+		formatString: 0
+		lineageTag: ff702ed0-66f6-4a5b-91f5-64889ce272c0
+		sourceLineageTag: countryId
+		summarizeBy: count
+		sourceColumn: countryId
+
+		annotation SummarizationSetBy = Automatic
+
+	column edmFilter1OptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 600b2fd7-ea0f-4973-a00a-cc26035f223f
+		sourceLineageTag: edmFilter1OptOut
+		summarizeBy: none
+		sourceColumn: edmFilter1OptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column edmFilter2OptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 8489d785-b2b4-4f73-b257-b6f60878ba8d
+		sourceLineageTag: edmFilter2OptOut
+		summarizeBy: none
+		sourceColumn: edmFilter2OptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column edmFilter3OptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 3d9e3f20-076e-4770-92f5-2ed55d05d6b7
+		sourceLineageTag: edmFilter3OptOut
+		summarizeBy: none
+		sourceColumn: edmFilter3OptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 3f47dc57-d5c0-4a98-8ca5-3870469d5a88
+		sourceLineageTag: email
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column email2
+		dataType: string
+		lineageTag: 265272b7-c2d5-4f55-a343-6f18336021eb
+		sourceLineageTag: email2
+		summarizeBy: none
+		sourceColumn: email2
+
+		annotation SummarizationSetBy = Automatic
+
+	column emailOptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: e7139d3c-3d52-4d3b-983e-756ac6562310
+		sourceLineageTag: emailOptOut
+		summarizeBy: none
+		sourceColumn: emailOptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column guestAccountId
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f45149b-cb99-4d41-93a5-f59f7a1d3777
+		sourceLineageTag: guestAccountId
+		summarizeBy: count
+		sourceColumn: guestAccountId
+
+		annotation SummarizationSetBy = Automatic
+
+	column languageSpokenId
+		dataType: int64
+		formatString: 0
+		lineageTag: 72cff17e-628c-4699-a743-f05098e3b791
+		sourceLineageTag: languageSpokenId
+		summarizeBy: count
+		sourceColumn: languageSpokenId
+
+		annotation SummarizationSetBy = Automatic
+
+	column marketingOptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 68391ea4-a13b-4161-a9e5-4a08c59236f7
+		sourceLineageTag: marketingOptOut
+		summarizeBy: none
+		sourceColumn: marketingOptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column mobile
+		dataType: string
+		lineageTag: 65a5966b-eb4f-449d-8be6-b2d21d9c2816
+		sourceLineageTag: mobile
+		summarizeBy: none
+		sourceColumn: mobile
+
+		annotation SummarizationSetBy = Automatic
+
+	column nationalityId
+		dataType: int64
+		formatString: 0
+		lineageTag: 99f6a258-ffbc-43e5-af36-9ce353954778
+		sourceLineageTag: nationalityId
+		summarizeBy: count
+		sourceColumn: nationalityId
+
+		annotation SummarizationSetBy = Automatic
+
+	column notes
+		dataType: string
+		lineageTag: 8109fbc6-d5e4-407f-88f9-2395b237ac3b
+		sourceLineageTag: notes
+		summarizeBy: none
+		sourceColumn: notes
+
+		annotation SummarizationSetBy = Automatic
+
+	column phoneOptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1791bcb7-8db5-48be-8dbb-a9ba1b03cc40
+		sourceLineageTag: phoneOptOut
+		summarizeBy: none
+		sourceColumn: phoneOptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column phoneAH
+		dataType: string
+		lineageTag: 5652e4bd-6951-450d-963b-59b6f2e989bc
+		sourceLineageTag: phoneAH
+		summarizeBy: none
+		sourceColumn: phoneAH
+
+		annotation SummarizationSetBy = Automatic
+
+	column postCode
+		dataType: string
+		lineageTag: 758084f5-3bdc-45ab-b356-dd7b8c4aa243
+		sourceLineageTag: postCode
+		summarizeBy: none
+		sourceColumn: postCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column privacyOptIn
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 3466801b-b852-40f1-8492-232e48f57cab
+		sourceLineageTag: privacyOptIn
+		summarizeBy: none
+		sourceColumn: privacyOptIn
+
+		annotation SummarizationSetBy = Automatic
+
+	column smsOptOut
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 7bc33a59-a25b-48cc-93a9-545a90460b4b
+		sourceLineageTag: smsOptOut
+		summarizeBy: none
+		sourceColumn: smsOptOut
+
+		annotation SummarizationSetBy = Automatic
+
+	column passportId
+		dataType: string
+		lineageTag: 204212d0-3f93-4e6d-a134-e2bdccc890c5
+		sourceLineageTag: passportId
+		summarizeBy: none
+		sourceColumn: passportId
+
+		annotation SummarizationSetBy = Automatic
+
+	column propertyId
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c8f2f40-8fa0-4f7d-a137-551dde3f7eca
+		sourceLineageTag: propertyId
+		summarizeBy: count
+		sourceColumn: propertyId
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: ebe12a8b-c3b9-477a-8642-ea7b9edaa324
+		sourceLineageTag: state
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column town
+		dataType: string
+		lineageTag: 43aa48fe-53fc-4529-87c9-c151ec92f00f
+		sourceLineageTag: town
+		summarizeBy: none
+		sourceColumn: town
+
+		annotation SummarizationSetBy = Automatic
+
+	column title
+		dataType: string
+		lineageTag: abbdace8-7748-4235-9050-7b1847638e55
+		sourceLineageTag: title
+		summarizeBy: none
+		sourceColumn: title
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined1
+		dataType: string
+		lineageTag: e8981403-6ae1-45f8-894d-9d4fa91867af
+		sourceLineageTag: userDefined1
+		summarizeBy: none
+		sourceColumn: userDefined1
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined2
+		dataType: string
+		lineageTag: f1fea038-014a-4a3b-86fa-e11be8f370a5
+		sourceLineageTag: userDefined2
+		summarizeBy: none
+		sourceColumn: userDefined2
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined3
+		dataType: string
+		lineageTag: 9586f79a-36fe-4e92-96e9-7bd621a5c49d
+		sourceLineageTag: userDefined3
+		summarizeBy: none
+		sourceColumn: userDefined3
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined4
+		dataType: string
+		lineageTag: b6dd926a-754b-45df-a451-6b9670698b37
+		sourceLineageTag: userDefined4
+		summarizeBy: none
+		sourceColumn: userDefined4
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined5
+		dataType: string
+		lineageTag: 49af5716-a013-478f-ad46-bd1b559bdf2d
+		sourceLineageTag: userDefined5
+		summarizeBy: none
+		sourceColumn: userDefined5
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined6
+		dataType: string
+		lineageTag: d6486cc8-c2b9-44b6-a8a0-fa88c38ddc7b
+		sourceLineageTag: userDefined6
+		summarizeBy: none
+		sourceColumn: userDefined6
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined7
+		dataType: string
+		lineageTag: cd6d9d74-4e12-42d0-897f-14f7b30a596d
+		sourceLineageTag: userDefined7
+		summarizeBy: none
+		sourceColumn: userDefined7
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined8
+		dataType: string
+		lineageTag: 92ee877d-54e7-4f0b-9c25-84853b6ffe0d
+		sourceLineageTag: userDefined8
+		summarizeBy: none
+		sourceColumn: userDefined8
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined9
+		dataType: string
+		lineageTag: 5f448e00-b91f-47ff-abee-82e034816879
+		sourceLineageTag: userDefined9
+		summarizeBy: none
+		sourceColumn: userDefined9
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined10
+		dataType: string
+		lineageTag: 51b42498-246b-413a-b2b3-c64d6c90281b
+		sourceLineageTag: userDefined10
+		summarizeBy: none
+		sourceColumn: userDefined10
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined11
+		dataType: string
+		lineageTag: b1c1373d-8436-4112-a720-7d0d8629ccc1
+		sourceLineageTag: userDefined11
+		summarizeBy: none
+		sourceColumn: userDefined11
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined12
+		dataType: string
+		lineageTag: 9e8c1f5b-f181-4e48-95aa-789edb4ce51b
+		sourceLineageTag: userDefined12
+		summarizeBy: none
+		sourceColumn: userDefined12
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined13
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 4d5d6896-7fca-401d-9d6b-0c32b5e4de27
+		sourceLineageTag: userDefined13
+		summarizeBy: none
+		sourceColumn: userDefined13
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined14
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 74b40987-ce3c-4d14-9f04-40cabd5dd7f4
+		sourceLineageTag: userDefined14
+		summarizeBy: none
+		sourceColumn: userDefined14
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined15
+		dataType: string
+		lineageTag: 455b63be-11cf-4da2-8332-e58159a89abc
+		sourceLineageTag: userDefined15
+		summarizeBy: none
+		sourceColumn: userDefined15
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined16
+		dataType: string
+		lineageTag: 601f8988-4846-44c4-9616-6a859001d1c1
+		sourceLineageTag: userDefined16
+		summarizeBy: none
+		sourceColumn: userDefined16
+
+		annotation SummarizationSetBy = Automatic
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 42737589-1071-4a8d-8549-568584758103
+		sourceLineageTag: id
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column guestGiven
+		dataType: string
+		lineageTag: eeedf379-b8c5-4b37-9dd0-22849d7c6be3
+		sourceLineageTag: guestGiven
+		summarizeBy: none
+		sourceColumn: guestGiven
+
+		annotation SummarizationSetBy = Automatic
+
+	column guestSurname
+		dataType: string
+		lineageTag: b16ebebe-f932-4c8b-9ce1-2659a4495e59
+		sourceLineageTag: guestSurname
+		summarizeBy: none
+		sourceColumn: guestSurname
+
+		annotation SummarizationSetBy = Automatic
+
+	partition guest = entity
+		mode: directLake
+		source
+			entityName: guest
+			expressionSource: 'DirectLake - RMS_LH'
+

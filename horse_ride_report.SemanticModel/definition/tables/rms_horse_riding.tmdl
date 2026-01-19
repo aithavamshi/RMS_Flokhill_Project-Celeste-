@@ -1,0 +1,461 @@
+table rms_horse_riding
+	lineageTag: 146184de-f5b6-4f22-882b-e420b24c455f
+
+	column accountId
+		dataType: int64
+		formatString: 0
+		lineageTag: fde71159-e1f0-4fad-8e44-fa5a5cc24c8f
+		summarizeBy: count
+		sourceColumn: accountId
+
+		annotation SummarizationSetBy = Automatic
+
+	column adults
+		dataType: int64
+		formatString: 0
+		lineageTag: fc8e6dcf-edb0-4219-96bf-ba9728aa701b
+		summarizeBy: sum
+		sourceColumn: adults
+
+		annotation SummarizationSetBy = Automatic
+
+	column allotmentAssociationId
+		dataType: string
+		lineageTag: 8414469a-ef33-41c0-bf18-f7bb4909cbb3
+		summarizeBy: none
+		sourceColumn: allotmentAssociationId
+
+		annotation SummarizationSetBy = Automatic
+
+	column allotmentId
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b647045-f98e-43f2-bb0a-58616eb77ea6
+		summarizeBy: count
+		sourceColumn: allotmentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column areaId
+		dataType: int64
+		formatString: 0
+		lineageTag: ef975e19-c5eb-48b7-a114-e8ee85c9be0e
+		summarizeBy: count
+		sourceColumn: areaId
+
+		annotation SummarizationSetBy = Automatic
+
+	column billingCategoryId
+		dataType: int64
+		formatString: 0
+		lineageTag: 839a60d0-a7d6-4598-b4b6-3a41ff38f730
+		summarizeBy: count
+		sourceColumn: billingCategoryId
+
+		annotation SummarizationSetBy = Automatic
+
+	column bookingSourceId
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f6b0235-b723-496d-980a-758e8067dab0
+		summarizeBy: count
+		sourceColumn: bookingSourceId
+
+		annotation SummarizationSetBy = Automatic
+
+	column bookingSourceName
+		dataType: string
+		lineageTag: 67ef1bca-9a49-49b8-89cc-758dd3877814
+		summarizeBy: none
+		sourceColumn: bookingSourceName
+
+		annotation SummarizationSetBy = Automatic
+
+	column cancelledDate
+		dataType: string
+		lineageTag: c85f2d7c-b01f-4e14-9887-3296658ca565
+		summarizeBy: none
+		sourceColumn: cancelledDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoryId
+		dataType: int64
+		formatString: 0
+		lineageTag: 220d96c9-9d49-403b-ac23-f3423ca3b10d
+		summarizeBy: count
+		sourceColumn: categoryId
+
+		annotation SummarizationSetBy = Automatic
+
+	column children
+		dataType: int64
+		formatString: 0
+		lineageTag: 5062c611-4671-4edb-9681-af4ccdb025fe
+		summarizeBy: sum
+		sourceColumn: children
+
+		annotation SummarizationSetBy = Automatic
+
+	column companyId
+		dataType: int64
+		formatString: 0
+		lineageTag: b85299b3-63ba-49b6-9129-349b0dbe6a3d
+		summarizeBy: count
+		sourceColumn: companyId
+
+		annotation SummarizationSetBy = Automatic
+
+	column departureDate
+		dataType: string
+		lineageTag: 76961356-b183-4b10-b306-36bf0d34c260
+		summarizeBy: none
+		sourceColumn: departureDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column discountId
+		dataType: int64
+		formatString: 0
+		lineageTag: ae80e848-7078-4f1e-aa2f-57bb81e7f007
+		summarizeBy: count
+		sourceColumn: discountId
+
+		annotation SummarizationSetBy = Automatic
+
+	column groupAllotmentId
+		dataType: int64
+		formatString: 0
+		lineageTag: 350f409b-9c24-41a8-bf46-c62995ed3d21
+		summarizeBy: count
+		sourceColumn: groupAllotmentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column groupOptionId
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f29b535-bd30-48ec-a029-6401fe98816c
+		summarizeBy: count
+		sourceColumn: groupOptionId
+
+		annotation SummarizationSetBy = Automatic
+
+	column groupReservationId
+		dataType: int64
+		formatString: 0
+		lineageTag: b4ba035c-fcca-4840-b41b-321a581f9d38
+		summarizeBy: count
+		sourceColumn: groupReservationId
+
+		annotation SummarizationSetBy = Automatic
+
+	column guestId
+		dataType: int64
+		formatString: 0
+		lineageTag: 09bc8652-331f-4991-8feb-0c2110ff0bb5
+		summarizeBy: none
+		sourceColumn: guestId
+
+		annotation SummarizationSetBy = Automatic
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c9017ef-0c75-46fb-986d-b37460ff53f1
+		summarizeBy: sum
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column infants
+		dataType: int64
+		formatString: 0
+		lineageTag: 85dd484c-4980-4933-8ecb-915ba3c0fcc1
+		summarizeBy: sum
+		sourceColumn: infants
+
+		annotation SummarizationSetBy = Automatic
+
+	column marketSegmentId
+		dataType: int64
+		formatString: 0
+		lineageTag: 54a25b70-0c03-4f85-9245-20c5e2314e75
+		summarizeBy: count
+		sourceColumn: marketSegmentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column mealPlanId
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b6f94c0-3de4-4c98-aca0-9190b097196a
+		summarizeBy: count
+		sourceColumn: mealPlanId
+
+		annotation SummarizationSetBy = Automatic
+
+	column notes
+		dataType: string
+		lineageTag: d2b8c733-2cb5-4c0f-af8c-98652d18c39b
+		summarizeBy: none
+		sourceColumn: notes
+
+		annotation SummarizationSetBy = Automatic
+
+	column onlineConfirmationId
+		dataType: int64
+		formatString: 0
+		lineageTag: ebe43c74-55f2-405d-8ebc-7bde5ee9ced3
+		summarizeBy: count
+		sourceColumn: onlineConfirmationId
+
+		annotation SummarizationSetBy = Automatic
+
+	column otaNotes
+		dataType: string
+		lineageTag: ebe10243-ccee-4ae8-8eaf-b554678a3351
+		summarizeBy: none
+		sourceColumn: otaNotes
+
+		annotation SummarizationSetBy = Automatic
+
+	column rateElementId
+		dataType: int64
+		formatString: 0
+		lineageTag: 10af8f29-d0e4-4987-bd26-6b4090c2d9be
+		summarizeBy: count
+		sourceColumn: rateElementId
+
+		annotation SummarizationSetBy = Automatic
+
+	column rateTypeId
+		dataType: int64
+		formatString: 0
+		lineageTag: b01220f1-bffa-4bd3-bf34-2ce5a40309dd
+		summarizeBy: count
+		sourceColumn: rateTypeId
+
+		annotation SummarizationSetBy = Automatic
+
+	column rateTypeName
+		dataType: string
+		lineageTag: ec6f1186-bdf6-44d3-b8e6-81232d01dc04
+		summarizeBy: none
+		sourceColumn: rateTypeName
+
+		annotation SummarizationSetBy = Automatic
+
+	column resTypeId
+		dataType: int64
+		formatString: 0
+		lineageTag: c878d2ae-e7dd-48e1-a3d1-c0a617f025a5
+		summarizeBy: count
+		sourceColumn: resTypeId
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 660c2475-0953-41e1-b0a9-1ff061383f0c
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column subMarketSegmentId
+		dataType: int64
+		formatString: 0
+		lineageTag: 011e58a2-0ca2-48d4-9ea3-688055bcbbef
+		summarizeBy: count
+		sourceColumn: subMarketSegmentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column travelAgentId
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b760caa-0a28-40f7-8403-56dfe6deca87
+		summarizeBy: count
+		sourceColumn: travelAgentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined1
+		dataType: string
+		lineageTag: d3af490d-0e10-4402-8081-ff6191d89582
+		summarizeBy: none
+		sourceColumn: userDefined1
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined10
+		dataType: string
+		lineageTag: b40a2949-810d-4850-8167-84ede2d6232a
+		summarizeBy: none
+		sourceColumn: userDefined10
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined11
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: d9695863-2cc5-41c4-a116-89f6d64ae2d6
+		summarizeBy: none
+		sourceColumn: userDefined11
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined12
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 27236139-d6c7-4930-bc4f-1d4a25f52390
+		summarizeBy: none
+		sourceColumn: userDefined12
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined13
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5769db91-0026-475a-997f-ffaa995c6135
+		summarizeBy: none
+		sourceColumn: userDefined13
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined14
+		dataType: string
+		lineageTag: 7bd37228-0291-4f75-8816-2912a4b2e183
+		summarizeBy: none
+		sourceColumn: userDefined14
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined15
+		dataType: string
+		lineageTag: 0a8cdc7f-490a-4a2d-a868-51eeb9d8c950
+		summarizeBy: none
+		sourceColumn: userDefined15
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined2
+		dataType: string
+		lineageTag: 74473702-dd1e-45e6-8d90-bae112ecbe7e
+		summarizeBy: none
+		sourceColumn: userDefined2
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined3
+		dataType: string
+		lineageTag: aa62561e-e7d9-44fa-9cae-efc36018e136
+		summarizeBy: none
+		sourceColumn: userDefined3
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined4
+		dataType: string
+		lineageTag: a3be9072-7bec-4c92-8a81-f8927190c2e2
+		summarizeBy: none
+		sourceColumn: userDefined4
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined5
+		dataType: string
+		lineageTag: 0b226a14-882d-44f3-8c8a-d6f203a1a830
+		summarizeBy: none
+		sourceColumn: userDefined5
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined6
+		dataType: string
+		lineageTag: e61b0ff6-c411-4b9e-b879-8e888386c0e8
+		summarizeBy: none
+		sourceColumn: userDefined6
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined7
+		dataType: string
+		lineageTag: 8d466e24-d908-41fc-9da1-b533ce08bd2d
+		summarizeBy: none
+		sourceColumn: userDefined7
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined8
+		dataType: string
+		lineageTag: 86d3de71-a044-42cb-b6fc-398178481b0f
+		summarizeBy: none
+		sourceColumn: userDefined8
+
+		annotation SummarizationSetBy = Automatic
+
+	column userDefined9
+		dataType: string
+		lineageTag: b31e47d9-c9a9-4f4a-84c1-5ad8d16e3a14
+		summarizeBy: none
+		sourceColumn: userDefined9
+
+		annotation SummarizationSetBy = Automatic
+
+	column voucherId
+		dataType: string
+		lineageTag: e219df2a-0b40-4860-9ae7-6c1fc5a03ef5
+		summarizeBy: none
+		sourceColumn: voucherId
+
+		annotation SummarizationSetBy = Automatic
+
+	column wholesalerId
+		dataType: int64
+		formatString: 0
+		lineageTag: ccbdf6e8-e92f-4b25-bb21-870d40dcd880
+		summarizeBy: count
+		sourceColumn: wholesalerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'arrivalDate.1'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c49aa847-e774-493a-8e66-c58f13ac2ea5
+		summarizeBy: none
+		sourceColumn: arrivalDate.1
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column arrival_time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 6c4907bc-0c62-417d-867a-25a12b21e99f
+		summarizeBy: none
+		sourceColumn: arrival_time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition rms_horse_riding = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("ivxrdaxcdssudi2fda4ebtbpl4-7fkeoyz32dbete42zqlgs2oqxm.datawarehouse.fabric.microsoft.com", "RMS_LH"),
+				    dbo_rms_horse_riding = Source{[Schema="dbo",Item="rms_horse_riding"]}[Data],
+				    #"Split Column by Position" = Table.SplitColumn(dbo_rms_horse_riding, "arrivalDate", Splitter.SplitTextByPositions({0, 10}, false), {"arrivalDate.1", "arrivalDate.2"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Split Column by Position",{{"arrivalDate.1", type date}, {"arrivalDate.2", type time}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"arrivalDate.2", "arrival_time"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Flash_Report_Api's"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "36c9ff42-34b3-8d24-421d-4d0ff483abb4"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "horse_ride_report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ffb4e44a-c9e8-ad96-4ff6-fdc6d9aa13b1"
+  }
+}

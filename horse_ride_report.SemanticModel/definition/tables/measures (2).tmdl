@@ -1,0 +1,89 @@
+table 'measures (2)'
+	lineageTag: bcdb91e5-06ff-4052-aee4-988d0458862e
+
+	measure total_bookings = COUNT(rms_horse_riding[guestId])
+		formatString: 0
+		lineageTag: 290a138f-34dc-4007-b406-a7ab95082eba
+
+	measure monthly_lsitings = CALCULATE(COUNTROWS(rms_horse_riding),DATESMTD(Dim_Date[Date]))
+		formatString: 0
+		lineageTag: 8b57c163-bea2-472f-ad17-72d982920c4a
+
+	measure 'Total Reservations' = ```
+			COUNT ( rms_horse_riding[id] )
+			
+			```
+		formatString: 0
+		lineageTag: 3e901e50-fcc5-4977-a9b4-d800f3581dba
+
+	measure 'Confirmed Bookings' = ```
+			
+			CALCULATE ( COUNT(rms_horse_riding[id]), rms_horse_riding[status] = "Confirmed" )
+			
+			```
+		formatString: 0
+		lineageTag: b00919e7-4ca8-41a0-9e0b-2ed589b512c1
+
+	measure 'Cancelled Bookings' = ```
+			
+			CALCULATE ( COUNT(rms_horse_riding[id]), rms_horse_riding[status] = "Cancelled" )
+			
+			```
+		formatString: 0
+		lineageTag: a89f3a9c-294f-40b0-90e7-a81795364b7d
+
+	measure 'Departed Bookings' = ```
+			
+			CALCULATE ( COUNT(rms_horse_riding[id]), rms_horse_riding[status] = "Departed" )
+			
+			```
+		formatString: 0
+		lineageTag: 29f63dcc-2260-432e-a6bb-740eed058bfe
+
+	measure 'Today Arrivals' = ```
+			
+			CALCULATE(
+			    COUNT(rms_horse_riding[id]),
+			    rms_horse_riding[arrivalDate.1] = TODAY()
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 3cf76af5-d029-413f-baf4-63f18392d043
+
+	measure 'Total Guests' = ```
+			
+			SUM(rms_horse_riding[adults]) +
+			SUM(rms_horse_riding[children]) +
+			SUM(rms_horse_riding[infants])
+			
+			```
+		formatString: 0
+		lineageTag: 917efb59-9a3e-4ec1-a975-53260c59ee08
+
+	measure 'Total Adults' = ```
+			
+			SUM(rms_horse_riding[adults]) 
+			```
+		formatString: 0
+		lineageTag: c5db4c9f-6fc5-4754-99b9-16ee70841617
+
+	column Column1
+		dataType: string
+		lineageTag: aee3ece9-7025-4efb-97fc-e30501ef23a1
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'measures (2)' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
